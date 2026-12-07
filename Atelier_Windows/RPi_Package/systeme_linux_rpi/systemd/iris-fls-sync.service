@@ -1,10 +1,15 @@
 [Unit]
 Description=IRIS VISION - Export Asynchrone Spool NOK vers Forvia FLS (SMBv3)
 After=network-online.target
+WantedBy=multi-user.target
 
 [Service]
 Type=oneshot
 User=root
+Environment=IRIS_HOME=/opt/iris_vision
+ExecStartPre=/usr/bin/echo "Starting IRIS FLS sync..."
 ExecStart=/opt/iris_vision/export_fls_smb.sh
 StandardOutput=journal
 StandardError=journal
+Restart=on-failure
+RestartSec=5

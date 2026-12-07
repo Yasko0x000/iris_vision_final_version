@@ -6,11 +6,11 @@
   "goal": "Mission 6h en continu sur iris_vision_final_version : (1) Corriger tous les bugs, sécuriser les sudoers, les scripts Bash RPi (auto_clone, make_golden_image, install_appliance) et la haute disponibilité Master/Spare/Slaves, (2) Harmoniser et compléter toute la documentation dans docs/ (corriger les routes 404, les doublons de numérotation, les PVID/VLAN et les procédures Forvia), (3) Développer et différencier radicalement les 3 variantes d'interface et d'ergonomie dans Atelier_Windows : transformer iris_trainer_design1_cockpit.py en Cockpit Industriel sombre Single-Screen HUD, transformer iris_trainer_design2_wizard.py en Assistant Guidé Step-by-Step en 4 étapes, et transformer iris_trainer_design3_analytics.py en Console Data-Science & Fleet Analytics style Grafana, tout en améliorant aussi iris_trainer_v5.py et en garantissant que chaque fichier compile sans erreur.",
   "git_branch": "nightlab-auto",
   "git_remote": "Branche 'nightlab-auto' reliée à git@github.com:Yasko0x000/iris_vision_final_version.git",
-  "current_cycle": 28,
+  "current_cycle": 31,
   "max_cycles": 85,
-  "commits_ok": 5,
+  "commits_ok": 6,
   "rollbacks": 0,
-  "last_action": "Cycle 28/85 : Modification de 'Atelier_Windows/RPi_Package/systeme_linux_rpi/boot_cmdline_iris.txt' (Passe #1 : Correction de bugs, cohérence doc/code, sécurité et robustesse.)...",
+  "last_action": "Cycle 31/85 : Modification de 'Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/iris-fls-sync.service' (Passe #1 : Correction de bugs, cohérence doc/code, sécurité et robustesse.)...",
   "stop_requested": false,
   "history": [
     "Cycle 1 (.gitattributes) : JSON trop long ou non valide, passage au cycle suivant.",
@@ -39,7 +39,10 @@
     "Cycle 24 (docs/06_INSTALLATION_RPI_DE_ZERO_ET_CYBER_OT.md) : JSON trop long ou non valide, passage au cycle suivant.",
     "Cycle 25 (docs/08_FICHE_REFLEXE_DEPANNAGE_URGENCE.md) : JSON trop long ou non valide, passage au cycle suivant.",
     "Cycle 26 (Atelier_Windows/trainer_config.json) : old_text non trouvé exactement ou aucun changement.",
-    "Cycle 27 (Atelier_Windows/RPi_Package/opt_iris_vision/master_spare.py) : JSON trop long ou non valide, passage au cycle suivant."
+    "Cycle 27 (Atelier_Windows/RPi_Package/opt_iris_vision/master_spare.py) : JSON trop long ou non valide, passage au cycle suivant.",
+    "✅ Cycle 28 [2026-12-07 23:35] : Edited Atelier_Windows/RPi_Package/systeme_linux_rpi/boot_cmdline_iris.txt (+1 -1) -> Add root and console options to boot cmdline (Push GitHub (nightlab-auto) OK)",
+    "Cycle 29 (Atelier_Windows/RPi_Package/systeme_linux_rpi/network_templates/bash_profile_kiosk) : JSON trop long ou non valide, passage au cycle suivant.",
+    "Cycle 30 (Atelier_Windows/RPi_Package/systeme_linux_rpi/security_ot/iris-block-usb-storage.conf) : JSON trop long ou non valide, passage au cycle suivant."
   ],
   "touched_counts": {
     ".gitattributes": 1,
@@ -69,6 +72,9 @@
     "docs/08_FICHE_REFLEXE_DEPANNAGE_URGENCE.md": 1,
     "Atelier_Windows/trainer_config.json": 1,
     "Atelier_Windows/RPi_Package/opt_iris_vision/master_spare.py": 1,
-    "Atelier_Windows/RPi_Package/systeme_linux_rpi/boot_cmdline_iris.txt": 1
+    "Atelier_Windows/RPi_Package/systeme_linux_rpi/boot_cmdline_iris.txt": 1,
+    "Atelier_Windows/RPi_Package/systeme_linux_rpi/network_templates/bash_profile_kiosk": 1,
+    "Atelier_Windows/RPi_Package/systeme_linux_rpi/security_ot/iris-block-usb-storage.conf": 1,
+    "Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/iris-fls-sync.service": 1
   }
 }

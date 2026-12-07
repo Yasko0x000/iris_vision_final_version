@@ -25,3 +25,6 @@ Audit complet, runtime simulé, état initial enregistré
 
 ### [2026-12-07 23:35] NightLab Cycle #28 — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/boot_cmdline_iris.txt` (+1 -1)
 - **Add root and console options to boot cmdline** : Added root device, rootwait, initrd, and console parameters to the boot command line, and reordered options for improved readability and boot performance.
+
+### [2026-12-07 23:42] NightLab Cycle #31 — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/iris-fls-sync.service` (+5 -0)
+- **Add WantedBy and Restart to iris-fls-sync.service** : Enhanced systemd unit with WantedBy, Restart, and environment variables for better reliability.
