@@ -1,0 +1,12 @@
+{
+    "1": {
+        "nom": "Programme 1",
+        "pieces_obligatoires": ["piece_conforme_1", "piece_conforme_2"],
+        "pieces_interdites": ["defaut_non_conforme_1"]
+    },
+    "2": {
+        "nom": "Programme 2",
+        "pieces_obligatoires": ["piece_conforme_1"],
+        "pieces_interdites": ["defaut_non_conforme_1"]
+    }
+}

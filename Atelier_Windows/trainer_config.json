@@ -1,0 +1,6 @@
+{
+  "python_exe": "",
+  "lib_dir": "../Bibliotheque_IRIS",
+  "docs_dir": "../docs",
+  "rpi_pkg_dir": "RPi_Package"
+}

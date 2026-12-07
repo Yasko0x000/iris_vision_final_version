@@ -1,0 +1,19 @@
+[Unit]
+Description=IRIS VISION - Noeud Spare Haute Disponibilite (Watchdog + VIP Profinet :5001)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=master
+Group=master
+WorkingDirectory=/opt/iris_vision
+ExecStart=/opt/iris_vision/venv/bin/python3 /opt/iris_vision/master_spare.py
+Restart=always
+RestartSec=3
+MemoryMax=2G
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

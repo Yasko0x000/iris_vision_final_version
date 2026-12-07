@@ -1,0 +1,11 @@
+[Unit]
+Description=IRIS VISION - Planificateur Export NOK Forvia FLS (Toutes les 60s)
+
+[Timer]
+OnBootSec=45s
+OnUnitActiveSec=60s
+AccuracySec=10s
+Unit=iris-fls-sync.service
+
+[Install]
+WantedBy=timers.target

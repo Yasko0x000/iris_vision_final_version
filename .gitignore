@@ -1,0 +1,23 @@
+﻿# Binaires lourds & Images OS (a mettre dans les Annexes / Releases, pas dans Git)
+*.exe
+*.img
+*.img.gz
+*.img.gz.tmp
+*.tar.gz
+*.zip
+*.bak
+*.log
+
+# Dossiers temporaires et caches Python / PyInstaller
+__pycache__/
+*.py[cod]
+Atelier_Windows/build/build_tmp/
+dist/
+build/
+
+# Dossiers de sauvegardes locales et modeles entraines
+Bibliotheque_IRIS/Parc_RPi_Sauvegardes/
+Bibliotheque_IRIS/_Backups_RPi/
+Bibliotheque_IRIS/*/modeles/
+simulations_nok/
+datasets_cache/

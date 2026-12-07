@@ -1,0 +1,24 @@
+# =====================================================================
+# IRIS VISION - Privilege Minimal Sudoers pour l'utilisateur 'master'
+# A copier dans /etc/sudoers.d/iris-vision-ha (chmod 440)
+# =====================================================================
+master ALL=(root) NOPASSWD: /opt/iris_vision/auto_clone.sh
+master ALL=(root) NOPASSWD: /opt/iris_vision/make_golden_image.sh *
+master ALL=(root) NOPASSWD: /usr/sbin/ip *
+master ALL=(root) NOPASSWD: /sbin/ip *
+master ALL=(root) NOPASSWD: /usr/bin/arping *
+master ALL=(root) NOPASSWD: /usr/sbin/arping *
+master ALL=(root) NOPASSWD: /usr/bin/nmcli *
+master ALL=(root) NOPASSWD: /usr/bin/systemctl *
+master ALL=(root) NOPASSWD: /bin/systemctl *
+master ALL=(root) NOPASSWD: /usr/bin/journalctl *
+master ALL=(root) NOPASSWD: /bin/journalctl *
+master ALL=(root) NOPASSWD: /usr/bin/crontab -l
+master ALL=(root) NOPASSWD: /usr/sbin/reboot
+master ALL=(root) NOPASSWD: /sbin/reboot
+master ALL=(root) NOPASSWD: /usr/bin/timedatectl *
+master ALL=(root) NOPASSWD: /usr/sbin/hwclock *
+master ALL=(root) NOPASSWD: /usr/bin/systemd-run *
+master ALL=(root) NOPASSWD: /usr/bin/hostnamectl *
+master ALL=(root) NOPASSWD: /usr/bin/timedatectl *
+master ALL=(root) NOPASSWD: /usr/sbin/hwclock *

@@ -1,0 +1,20 @@
+[Unit]
+Description=IRIS VISION - Orchestrateur Maitre (Snap7 S7-1500 + IHM Kiosque :5000)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=master
+Group=master
+WorkingDirectory=/opt/iris_vision
+ExecStartPre=+-/usr/sbin/ip addr replace 192.168.0.5/24 dev eth0.10
+ExecStart=/opt/iris_vision/venv/bin/python3 /opt/iris_vision/master_prod.py
+Restart=always
+RestartSec=3
+MemoryMax=3G
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

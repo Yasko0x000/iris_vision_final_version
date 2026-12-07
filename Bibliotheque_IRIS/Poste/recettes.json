@@ -1,0 +1,12 @@
+{
+    "1": {
+        "nom": "Gauche",
+        "pieces_obligatoires": [],
+        "pieces_interdites": []
+    },
+    "2": {
+        "nom": "Droite",
+        "pieces_obligatoires": [],
+        "pieces_interdites": []
+    }
+}

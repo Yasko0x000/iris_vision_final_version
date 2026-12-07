@@ -1,0 +1,46 @@
+{
+    "nom_ligne": "IRIS VISION",
+    "ip_automate": "192.168.0.1",
+    "ip_vip_profinet": "192.168.0.5",
+    "iface_vip": "eth0.10",
+    "ip_spare": "192.168.10.11",
+    "db_number": 19,
+    "delai_agv": 0.5,
+    "nb_cameras": 2,
+    "capture_selection": [1, 2],
+    "ref_plc_actif": true,
+    "barcode_db": 4040,
+    "barcode_byte": 14,
+    "serial_db": 20,
+    "serial_offset": 152,
+    "default_prefix": "S",
+    "cameras": [
+        {
+            "id": 1,
+            "nom": "Camera 1",
+            "ip": "192.168.10.11",
+            "port": 5000
+        },
+        {
+            "id": 2,
+            "nom": "Camera 2",
+            "ip": "192.168.10.12",
+            "port": 5000
+        }
+    ],
+    "fls_enabled": false,
+    "fls_target": "//serveur-fls.forvia.local/partage_vision",
+    "fls_subdir": "IRIS_VISION_NOK",
+    "delai_synchro_photos_heures": 1,
+    "gestion_stockage": {
+        "limite_go": 800,
+        "compression_qualite": 60,
+        "format_export": "webp"
+    },
+    "passwords": {
+        "maintenance": "toto",
+        "superadmin": "root",
+        "pin": "1234",
+        "net_ip": "forvia-net-admin"
+    }
+}

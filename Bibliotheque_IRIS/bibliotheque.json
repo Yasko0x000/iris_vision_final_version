@@ -1,0 +1,23 @@
+{
+  "postes": [
+    {
+      "id": "p_5d6815b9aa",
+      "nom": "Poste",
+      "dossier": "Poste",
+      "description": "",
+      "recettes": {
+        "1": {
+          "nom": "Gauche",
+          "pieces_obligatoires": [],
+          "pieces_interdites": []
+        },
+        "2": {
+          "nom": "Droite",
+          "pieces_obligatoires": [],
+          "pieces_interdites": []
+        }
+      },
+      "modeles": []
+    }
+  ]
+}

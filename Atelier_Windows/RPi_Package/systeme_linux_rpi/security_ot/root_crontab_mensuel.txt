@@ -1,0 +1,3 @@
+# Sauvegarde mensuelle automatique NVMe -> Carte SD (1er du mois a 03h00)
+# Installer via : sudo crontab -e
+0 3 1 * * /opt/iris_vision/auto_clone.sh >> /opt/iris_vision/cron_clone.log 2>&1

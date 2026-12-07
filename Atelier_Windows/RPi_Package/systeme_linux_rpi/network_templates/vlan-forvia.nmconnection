@@ -1,0 +1,25 @@
+[connection]
+id=iris-vlan30-forvia
+uuid=20260000-0000-4000-8000-000000000030
+type=vlan
+interface-name=eth0.30
+autoconnect=false
+
+[vlan]
+egress-priority-map=
+flags=1
+id=30
+ingress-priority-map=
+parent=eth0
+
+[ipv4]
+# Adapter IP/masque attribues par l'equipe Reseau Forvia lors de l'activation VLAN 30
+address1=10.50.10.25/24
+method=manual
+# Cyber-OT : JAMAIS de passerelle par defaut sur le reseau usine
+never-default=true
+# Route statique /32 stricte vers le serveur SMB FLS uniquement (remplacer IP cible & passerelle VLAN 30)
+route1=10.50.20.10/32,10.50.10.1
+
+[ipv6]
+method=disabled

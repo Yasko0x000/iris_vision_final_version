@@ -1,0 +1,4 @@
+# Copier vers /etc/iris-vision/fls_smb.cred puis : sudo chmod 600 /etc/iris-vision/fls_smb.cred
+username=SVC_IRIS_VISION
+password=A_REMPLACER_PAR_SECRET_FORVIA
+domain=FORVIA

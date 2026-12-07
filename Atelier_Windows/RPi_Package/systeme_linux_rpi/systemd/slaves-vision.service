@@ -1,0 +1,20 @@
+[Unit]
+Description=IRIS VISION - Noeud Camera IA Esclave (YOLO + V4L2 :5000)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=master
+Group=master
+SupplementaryGroups=video
+WorkingDirectory=/opt/iris_vision
+ExecStart=/opt/iris_vision/venv/bin/python3 /opt/iris_vision/slaves_prod.py
+Restart=always
+RestartSec=3
+MemoryMax=6G
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

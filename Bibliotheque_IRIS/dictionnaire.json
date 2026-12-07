@@ -1,0 +1,36 @@
+{
+  "updated_at": "2026-12-07 05:23",
+  "elements": [
+    {
+      "code": "piece_conforme_1",
+      "label": "Composant Conforme 1",
+      "type": "piece",
+      "zone": "Poste 1",
+      "description": "Exemple de piece obligatoire a detecter"
+    },
+    {
+      "code": "piece_conforme_2",
+      "label": "Composant Conforme 2",
+      "type": "piece",
+      "zone": "Poste 1",
+      "description": "Exemple de piece obligatoire a detecter"
+    },
+    {
+      "code": "defaut_non_conforme_1",
+      "label": "Defaut / Anomalie",
+      "type": "defaut",
+      "zone": "Poste 1",
+      "description": "Exemple de classe interdite (declenche un NOK)"
+    }
+  ],
+  "programmes_types": [
+    {
+      "id": "pt_standard_1",
+      "num_defaut": "1",
+      "nom": "Programme Standard",
+      "pieces_obligatoires": ["piece_conforme_1", "piece_conforme_2"],
+      "pieces_interdites": ["defaut_non_conforme_1"],
+      "description": "Modele de recette generique"
+    }
+  ]
+}

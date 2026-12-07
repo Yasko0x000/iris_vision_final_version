@@ -1,0 +1,10 @@
+[Unit]
+Description=IRIS VISION - Export Asynchrone Spool NOK vers Forvia FLS (SMBv3)
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/opt/iris_vision/export_fls_smb.sh
+StandardOutput=journal
+StandardError=journal

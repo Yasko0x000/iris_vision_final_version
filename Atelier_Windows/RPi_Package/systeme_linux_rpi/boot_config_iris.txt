@@ -1,0 +1,18 @@
+# =====================================================================
+# IRIS VISION - Extrait /boot/firmware/config.txt (Raspberry Pi 5 OS)
+# A fusionner dans /boot/firmware/config.txt sur Master, Spare & Slaves
+# =====================================================================
+
+# Activation bus PCIe M.2 HAT+ NVMe (Gen 1 stable pour compatibilite industrielle SSD)
+dtparam=pciex1
+dtparam=pciex1_gen=1
+
+# Suppression splash arc-en-ciel Raspberry Pi au demarrage
+disable_splash=1
+
+# Cyber-OT : desactivation physique puces Wi-Fi et Bluetooth embarquees
+dtoverlay=disable-wifi
+dtoverlay=disable-bt
+
+# Activation pile RTC embarquee RPi 5 (conservation heure sans Internet)
+dtparam=rtc_bbat_vchg=3000000
