@@ -16,6 +16,7 @@ L'objectif de l'architecture IRIS VISION est **zéro arrêt de production prolon
 2. Il active automatiquement l'adresse de secours :
    - `sudo ip addr replace 192.168.0.5/24 dev eth0.10` (montage de la **VIP Profinet**),
    - `sudo arping -c 3 -U -I eth0.10 192.168.0.5` *(repli `-A` si besoin)* afin de forcer la mise à jour de la table CAM du SCALANCE XC208 et du cache ARP du S7-1500.
+   - `sudo iperf3 -c 192.168.0.5 -p 5001 -t 5` pour mesurer la latence réseau et ajuster le timeout de heartbeat.
 3. Il ouvre immédiatement la connexion Snap7 au S7-1500 et pilote les inspections de toutes les caméras Esclaves (y compris la sienne sur `:5000`).
 4. **Retour à la normale (Failback)** : dès que le Maître redevient sain sur `/api/heartbeat` (sauf forçage manuel activé), le Spare retire la VIP (`ip addr del`) et repasse en `STANDBY`.
 

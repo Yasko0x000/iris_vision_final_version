@@ -19,3 +19,6 @@ Added root device, rootwait, initrd, and console parameters to the boot command 
 ### ✅ Cycle 31 [2026-12-07 23:42] — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/iris-fls-sync.service` (+5 -0) : Add WantedBy and Restart to iris-fls-sync.service
 Enhanced systemd unit with WantedBy, Restart, and environment variables for better reliability.
 
+### ✅ Cycle 33 [2026-12-07 23:49] — Edited `docs/05_HAUTE_DISPONIBILITE_ET_PRA.md` (+1 -0) : Amélioration du failover avec monitoring de latence
+Ajout d'un test de latence réseau via iperf3 pour optimiser le timeout de heartbeat et la stabilité du failover
+
