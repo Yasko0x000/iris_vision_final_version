@@ -1,0 +1,38 @@
+{
+  "project": "iris_vision_final_version",
+  "lab_name": "iris_vision_final_version-NIGHTLAB",
+  "status": "running",
+  "started_at": "2026-12-07 22:20:05",
+  "goal": "Mission 6h en continu sur iris_vision_final_version : (1) Corriger tous les bugs, sécuriser les sudoers, les scripts Bash RPi (auto_clone, make_golden_image, install_appliance) et la haute disponibilité Master/Spare/Slaves, (2) Harmoniser et compléter toute la documentation dans docs/ (corriger les routes 404, les doublons de numérotation, les PVID/VLAN et les procédures Forvia), (3) Développer et différencier radicalement les 3 variantes d'interface et d'ergonomie dans Atelier_Windows : transformer iris_trainer_design1_cockpit.py en Cockpit Industriel sombre Single-Screen HUD, transformer iris_trainer_design2_wizard.py en Assistant Guidé Step-by-Step en 4 étapes, et transformer iris_trainer_design3_analytics.py en Console Data-Science & Fleet Analytics style Grafana, tout en améliorant aussi iris_trainer_v5.py et en garantissant que chaque fichier compile sans erreur.",
+  "git_branch": "nightlab-auto",
+  "git_remote": "Branche 'nightlab-auto' reliée à git@github.com:Yasko0x000/iris_vision_final_version.git",
+  "current_cycle": 10,
+  "max_cycles": 85,
+  "commits_ok": 0,
+  "rollbacks": 0,
+  "last_action": "Cycle 10/85 : Modification de 'Atelier_Windows/RPi_Package/systeme_linux_rpi/eeprom_boot.conf' (Passe #1 : Correction de bugs, cohérence doc/code, sécurité et robustesse.)...",
+  "stop_requested": false,
+  "history": [
+    "Cycle 1 (.gitattributes) : JSON trop long ou non valide, passage au cycle suivant.",
+    "Cycle 2 (Atelier_Windows/iris_trainer_design2_wizard.py) : JSON trop long ou non valide, passage au cycle suivant.",
+    "Cycle 3 (Atelier_Windows/iris_trainer_design1_cockpit.py) : JSON trop long ou non valide, passage au cycle suivant.",
+    "Cycle 4 (Atelier_Windows/RPi_Package/opt_iris_vision/auto_clone.sh) : JSON trop long ou non valide, passage au cycle suivant.",
+    "Cycle 5 (Atelier_Windows/RPi_Package/opt_iris_vision/dashboard_config.json) : JSON trop long ou non valide, passage au cycle suivant.",
+    "Cycle 6 (Atelier_Windows/RPi_Package/opt_iris_vision/make_golden_image.sh) : JSON trop long ou non valide, passage au cycle suivant.",
+    "Cycle 7 (Atelier_Windows/iris_trainer_design3_analytics.py) : JSON trop long ou non valide, passage au cycle suivant.",
+    "Cycle 8 (Atelier_Windows/RPi_Package/opt_iris_vision/slaves_prod.py) : JSON trop long ou non valide, passage au cycle suivant.",
+    "Cycle 9 (Atelier_Windows/iris_trainer_v5.py) : JSON trop long ou non valide, passage au cycle suivant."
+  ],
+  "touched_counts": {
+    ".gitattributes": 1,
+    "Atelier_Windows/iris_trainer_design2_wizard.py": 1,
+    "Atelier_Windows/iris_trainer_design1_cockpit.py": 1,
+    "Atelier_Windows/RPi_Package/opt_iris_vision/auto_clone.sh": 1,
+    "Atelier_Windows/RPi_Package/opt_iris_vision/dashboard_config.json": 1,
+    "Atelier_Windows/RPi_Package/opt_iris_vision/make_golden_image.sh": 1,
+    "Atelier_Windows/iris_trainer_design3_analytics.py": 1,
+    "Atelier_Windows/RPi_Package/opt_iris_vision/slaves_prod.py": 1,
+    "Atelier_Windows/iris_trainer_v5.py": 1,
+    "Atelier_Windows/RPi_Package/systeme_linux_rpi/eeprom_boot.conf": 1
+  }
+}
