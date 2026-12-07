@@ -7,3 +7,6 @@ Add Type=idle, Restart=on-failure, Description, After, WantedBy to autologin-tty
 ### ✅ Cycle 18 [2026-12-07 23:12] — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/master-spare.service` (+7 -4) : Update master-spare.service
 Updated service file to use pi user, set environment path, added ExecStartPre and ExecReload, changed working directory, restart on-failure, etc.
 
+### ✅ Cycle 19 [2026-12-07 23:13] — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/slaves-vision.service` (+5 -3) : Add dependency, restart on-failure, pre-start check, env vars
+Enhanced systemd unit for slaves-vision: added dependency on master-vision.service, changed restart policy to on-failure, added ExecStartPre for network check, added environment variables for logging and metrics
+

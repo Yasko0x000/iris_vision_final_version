@@ -1,6 +1,6 @@
 [Unit]
 Description=IRIS VISION - Noeud Camera IA Esclave (YOLO + V4L2 :5000)
-After=network-online.target
+After=network-online.target master-vision.service
 Wants=network-online.target
 
 [Service]
@@ -9,10 +9,12 @@ User=master
 Group=master
 SupplementaryGroups=video
 WorkingDirectory=/opt/iris_vision
+ExecStartPre=/usr/bin/nc -z -w 5 192.168.1.1 5000
 ExecStart=/opt/iris_vision/venv/bin/python3 /opt/iris_vision/slaves_prod.py
-Restart=always
-RestartSec=3
+Restart=on-failure
+RestartSec=5
 MemoryMax=6G
+Environment=LOG_LEVEL=info LOG_FILE=/var/log/slaves-vision.log METRICS_ENDPOINT=http://metrics.local:9090
 StandardOutput=journal
 StandardError=journal
 
