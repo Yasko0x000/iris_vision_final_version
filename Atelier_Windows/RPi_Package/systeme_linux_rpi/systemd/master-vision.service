@@ -8,9 +8,13 @@ Type=simple
 User=master
 Group=master
 WorkingDirectory=/opt/iris_vision
+Environment=PATH=/opt/iris_vision/venv/bin:/usr/local/bin:/usr/bin
+Environment=PYTHONPATH=/opt/iris_vision
 ExecStartPre=+-/usr/sbin/ip addr replace 192.168.0.5/24 dev eth0.10
 ExecStart=/opt/iris_vision/venv/bin/python3 /opt/iris_vision/master_prod.py
-Restart=always
+ExecReload=/opt/iris_vision/venv/bin/python3 /opt/iris_vision/master_reload.py
+ExecStop=/opt/iris_vision/venv/bin/python3 /opt/iris_vision/master_stop.py
+Restart=on-failure
 RestartSec=3
 MemoryMax=3G
 StandardOutput=journal

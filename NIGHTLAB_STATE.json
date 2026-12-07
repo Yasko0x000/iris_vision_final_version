@@ -6,11 +6,11 @@
   "goal": "Mission 6h en continu sur iris_vision_final_version : (1) Corriger tous les bugs, sécuriser les sudoers, les scripts Bash RPi (auto_clone, make_golden_image, install_appliance) et la haute disponibilité Master/Spare/Slaves, (2) Harmoniser et compléter toute la documentation dans docs/ (corriger les routes 404, les doublons de numérotation, les PVID/VLAN et les procédures Forvia), (3) Développer et différencier radicalement les 3 variantes d'interface et d'ergonomie dans Atelier_Windows : transformer iris_trainer_design1_cockpit.py en Cockpit Industriel sombre Single-Screen HUD, transformer iris_trainer_design2_wizard.py en Assistant Guidé Step-by-Step en 4 étapes, et transformer iris_trainer_design3_analytics.py en Console Data-Science & Fleet Analytics style Grafana, tout en améliorant aussi iris_trainer_v5.py et en garantissant que chaque fichier compile sans erreur.",
   "git_branch": "nightlab-auto",
   "git_remote": "Branche 'nightlab-auto' reliée à git@github.com:Yasko0x000/iris_vision_final_version.git",
-  "current_cycle": 19,
+  "current_cycle": 23,
   "max_cycles": 85,
-  "commits_ok": 3,
+  "commits_ok": 4,
   "rollbacks": 0,
-  "last_action": "Cycle 19/85 : Modification de 'Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/slaves-vision.service' (Passe #1 : Add dependency on master-vision.service, set restart=on-failure, add ExecStartPre to check network connectivity, and include environment variables for logging and metrics)...",
+  "last_action": "Cycle 23/85 : Modification de 'Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/master-vision.service' (Passe #1 : Add dependency on network-online.target, restart on failure, environment variables, ExecStartPre, ExecStart, ExecReload, ExecStop, and WantedBy=multi-user.target)...",
   "stop_requested": false,
   "history": [
     "Cycle 1 (.gitattributes) : JSON trop long ou non valide, passage au cycle suivant.",
@@ -30,7 +30,11 @@
     "Cycle 15 (Atelier_Windows/RPi_Package/opt_iris_vision/master_prod.py) : JSON trop long ou non valide, passage au cycle suivant.",
     "✅ Cycle 16 [2026-12-07 23:07] : Edited Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/autologin-tty1.conf (+5 -0) -> Improve autologin-tty1 service (Push GitHub (nightlab-auto) OK)",
     "Cycle 17 (Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/iris-fls-sync.timer) : JSON trop long ou non valide, passage au cycle suivant.",
-    "✅ Cycle 18 [2026-12-07 23:12] : Edited Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/master-spare.service (+7 -4) -> Update master-spare.service (Push GitHub (nightlab-auto) OK)"
+    "✅ Cycle 18 [2026-12-07 23:12] : Edited Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/master-spare.service (+7 -4) -> Update master-spare.service (Push GitHub (nightlab-auto) OK)",
+    "✅ Cycle 19 [2026-12-07 23:13] : Edited Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/slaves-vision.service (+5 -3) -> Add dependency, restart on-failure, pre-start check, env vars (Push GitHub (nightlab-auto) OK)",
+    "Cycle 20 (Bibliotheque_IRIS/Poste/recettes.json) : old_text non trouvé exactement ou aucun changement.",
+    "Cycle 21 (docs/01_MANUEL_OPERATEUR_LIGNE.md) : JSON trop long ou non valide, passage au cycle suivant.",
+    "Cycle 22 (docs/03_MANUEL_SUPERADMIN.md) : JSON trop long ou non valide, passage au cycle suivant."
   ],
   "touched_counts": {
     ".gitattributes": 1,
@@ -51,6 +55,10 @@
     "Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/autologin-tty1.conf": 1,
     "Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/iris-fls-sync.timer": 1,
     "Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/master-spare.service": 1,
-    "Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/slaves-vision.service": 1
+    "Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/slaves-vision.service": 1,
+    "Bibliotheque_IRIS/Poste/recettes.json": 1,
+    "docs/01_MANUEL_OPERATEUR_LIGNE.md": 1,
+    "docs/03_MANUEL_SUPERADMIN.md": 1,
+    "Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/master-vision.service": 1
   }
 }

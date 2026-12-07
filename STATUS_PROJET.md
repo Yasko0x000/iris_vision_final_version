@@ -19,3 +19,6 @@ Audit complet, runtime simulé, état initial enregistré
 
 ### [2026-12-07 23:13] NightLab Cycle #19 — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/slaves-vision.service` (+5 -3)
 - **Add dependency, restart on-failure, pre-start check, env vars** : Enhanced systemd unit for slaves-vision: added dependency on master-vision.service, changed restart policy to on-failure, added ExecStartPre for network check, added environment variables for logging and metrics
+
+### [2026-12-07 23:23] NightLab Cycle #23 — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/master-vision.service` (+5 -1)
+- **Add network dependency, restart on failure, env vars, reload/stop** : Enhanced systemd service file with environment variables, ExecReload, ExecStop, and changed restart policy to on-failure.
