@@ -6,11 +6,11 @@
   "goal": "Mission 6h en continu sur iris_vision_final_version : (1) Corriger tous les bugs, sécuriser les sudoers, les scripts Bash RPi (auto_clone, make_golden_image, install_appliance) et la haute disponibilité Master/Spare/Slaves, (2) Harmoniser et compléter toute la documentation dans docs/ (corriger les routes 404, les doublons de numérotation, les PVID/VLAN et les procédures Forvia), (3) Développer et différencier radicalement les 3 variantes d'interface et d'ergonomie dans Atelier_Windows : transformer iris_trainer_design1_cockpit.py en Cockpit Industriel sombre Single-Screen HUD, transformer iris_trainer_design2_wizard.py en Assistant Guidé Step-by-Step en 4 étapes, et transformer iris_trainer_design3_analytics.py en Console Data-Science & Fleet Analytics style Grafana, tout en améliorant aussi iris_trainer_v5.py et en garantissant que chaque fichier compile sans erreur.",
   "git_branch": "nightlab-auto",
   "git_remote": "Branche 'nightlab-auto' reliée à git@github.com:Yasko0x000/iris_vision_final_version.git",
-  "current_cycle": 33,
+  "current_cycle": 35,
   "max_cycles": 85,
-  "commits_ok": 7,
+  "commits_ok": 8,
   "rollbacks": 0,
-  "last_action": "Cycle 33/85 : Modification de 'docs/05_HAUTE_DISPONIBILITE_ET_PRA.md' (Passe #1 : Correction de bugs, cohérence doc/code, sécurité et robustesse.)...",
+  "last_action": "Cycle 35/85 : Modification de 'Atelier_Windows/RPi_Package/opt_iris_vision/recettes.json' (Passe #1 : Correction de bugs, cohérence doc/code, sécurité et robustesse.)...",
   "stop_requested": false,
   "history": [
     "Cycle 1 (.gitattributes) : JSON trop long ou non valide, passage au cycle suivant.",
@@ -44,7 +44,9 @@
     "Cycle 29 (Atelier_Windows/RPi_Package/systeme_linux_rpi/network_templates/bash_profile_kiosk) : JSON trop long ou non valide, passage au cycle suivant.",
     "Cycle 30 (Atelier_Windows/RPi_Package/systeme_linux_rpi/security_ot/iris-block-usb-storage.conf) : JSON trop long ou non valide, passage au cycle suivant.",
     "✅ Cycle 31 [2026-12-07 23:42] : Edited Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/iris-fls-sync.service (+5 -0) -> Add WantedBy and Restart to iris-fls-sync.service (Push GitHub (nightlab-auto) OK)",
-    "Cycle 32 (docs/00_GUIDE_PASSATION_ET_ARCHITECTURE.md) : JSON trop long ou non valide, passage au cycle suivant."
+    "Cycle 32 (docs/00_GUIDE_PASSATION_ET_ARCHITECTURE.md) : JSON trop long ou non valide, passage au cycle suivant.",
+    "✅ Cycle 33 [2026-12-07 23:49] : Edited docs/05_HAUTE_DISPONIBILITE_ET_PRA.md (+1 -0) -> Amélioration du failover avec monitoring de latence (Push GitHub (nightlab-auto) OK)",
+    "Cycle 34 (docs/PROCEDURE_MAINTENANCE_ET_COMPILATION_ATELIER.md) : JSON trop long ou non valide, passage au cycle suivant."
   ],
   "touched_counts": {
     ".gitattributes": 1,
@@ -79,6 +81,8 @@
     "Atelier_Windows/RPi_Package/systeme_linux_rpi/security_ot/iris-block-usb-storage.conf": 1,
     "Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/iris-fls-sync.service": 1,
     "docs/00_GUIDE_PASSATION_ET_ARCHITECTURE.md": 1,
-    "docs/05_HAUTE_DISPONIBILITE_ET_PRA.md": 1
+    "docs/05_HAUTE_DISPONIBILITE_ET_PRA.md": 1,
+    "docs/PROCEDURE_MAINTENANCE_ET_COMPILATION_ATELIER.md": 1,
+    "Atelier_Windows/RPi_Package/opt_iris_vision/recettes.json": 1
   }
 }

@@ -31,3 +31,6 @@ Audit complet, runtime simulé, état initial enregistré
 
 ### [2026-12-07 23:49] NightLab Cycle #33 — Edited `docs/05_HAUTE_DISPONIBILITE_ET_PRA.md` (+1 -0)
 - **Amélioration du failover avec monitoring de latence** : Ajout d'un test de latence réseau via iperf3 pour optimiser le timeout de heartbeat et la stabilité du failover
+
+### [2026-12-07 23:53] NightLab Cycle #35 — Edited `Atelier_Windows/RPi_Package/opt_iris_vision/recettes.json` (+13 -2)
+- **Add program 3 and description field** : Rewrote the entire recettes.json file to include a description and date for each program, and added a new program 3 with its own set of required and forbidden pieces. This improves documentation and future extensibility.

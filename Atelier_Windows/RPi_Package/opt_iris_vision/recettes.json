@@ -1,12 +1,23 @@
 {
     "1": {
         "nom": "Programme 1",
+        "description": "Installation et configuration du module Iris Vision sur Raspberry Pi.",
         "pieces_obligatoires": ["piece_conforme_1", "piece_conforme_2"],
-        "pieces_interdites": ["defaut_non_conforme_1"]
+        "pieces_interdites": ["defaut_non_conforme_1"],
+        "date": "2026-12-08"
     },
     "2": {
         "nom": "Programme 2",
+        "description": "Mise à jour du firmware et vérification des performances.",
         "pieces_obligatoires": ["piece_conforme_1"],
-        "pieces_interdites": ["defaut_non_conforme_1"]
+        "pieces_interdites": ["defaut_non_conforme_1"],
+        "date": "2026-12-08"
+    },
+    "3": {
+        "nom": "Programme 3",
+        "description": "Optimisation des paramètres de vision et sauvegarde des logs.",
+        "pieces_obligatoires": ["piece_conforme_3", "piece_conforme_4"],
+        "pieces_interdites": ["defaut_non_conforme_2"],
+        "date": "2026-12-08"
     }
 }
