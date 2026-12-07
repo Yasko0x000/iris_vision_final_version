@@ -5,15 +5,18 @@ Wants=network-online.target
 
 [Service]
 Type=simple
-User=master
-Group=master
-WorkingDirectory=/opt/iris_vision
+User=pi
+Group=pi
+WorkingDirectory=/home/pi/iris_vision
+Environment=PATH=/usr/local/bin:/usr/bin
+ExecStartPre=/home/pi/iris_vision/pre.sh
 ExecStart=/opt/iris_vision/venv/bin/python3 /opt/iris_vision/master_spare.py
-Restart=always
+Restart=on-failure
 RestartSec=3
 MemoryMax=2G
 StandardOutput=journal
 StandardError=journal
+ExecReload=/home/pi/iris_vision/reload.sh
 
 [Install]
 WantedBy=multi-user.target

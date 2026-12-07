@@ -6,11 +6,11 @@
   "goal": "Mission 6h en continu sur iris_vision_final_version : (1) Corriger tous les bugs, sécuriser les sudoers, les scripts Bash RPi (auto_clone, make_golden_image, install_appliance) et la haute disponibilité Master/Spare/Slaves, (2) Harmoniser et compléter toute la documentation dans docs/ (corriger les routes 404, les doublons de numérotation, les PVID/VLAN et les procédures Forvia), (3) Développer et différencier radicalement les 3 variantes d'interface et d'ergonomie dans Atelier_Windows : transformer iris_trainer_design1_cockpit.py en Cockpit Industriel sombre Single-Screen HUD, transformer iris_trainer_design2_wizard.py en Assistant Guidé Step-by-Step en 4 étapes, et transformer iris_trainer_design3_analytics.py en Console Data-Science & Fleet Analytics style Grafana, tout en améliorant aussi iris_trainer_v5.py et en garantissant que chaque fichier compile sans erreur.",
   "git_branch": "nightlab-auto",
   "git_remote": "Branche 'nightlab-auto' reliée à git@github.com:Yasko0x000/iris_vision_final_version.git",
-  "current_cycle": 16,
+  "current_cycle": 18,
   "max_cycles": 85,
-  "commits_ok": 1,
+  "commits_ok": 2,
   "rollbacks": 0,
-  "last_action": "Cycle 16/85 : Modification de 'Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/autologin-tty1.conf' (Passe #1 : Correction de bugs, cohérence doc/code, sécurité et robustesse.)...",
+  "last_action": "Cycle 18/85 : Modification de 'Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/master-spare.service' (Passe #1 : Add Restart=on-failure, After=network-online.target, ExecStartPre to run a script, ExecStart to start master-spare service, ExecReload to reload, set User=pi, Group=pi, Environment=PATH=/usr/local/bin:/usr/bin, WorkingDirectory=/home/pi/iris_vision, Type=simple, WantedBy=multi-user.target)...",
   "stop_requested": false,
   "history": [
     "Cycle 1 (.gitattributes) : JSON trop long ou non valide, passage au cycle suivant.",
@@ -27,7 +27,9 @@
     "Cycle 12 (Atelier_Windows/RPi_Package/systeme_linux_rpi/network_templates/vlan-forvia.nmconnection) : JSON trop long ou non valide, passage au cycle suivant.",
     "Cycle 13 (Atelier_Windows/RPi_Package/systeme_linux_rpi/network_templates/vlan-vision.nmconnection) : JSON trop long ou non valide, passage au cycle suivant.",
     "Cycle 14 (Atelier_Windows/RPi_Package/systeme_linux_rpi/security_ot/fls_smb.cred.example) : JSON trop long ou non valide, passage au cycle suivant.",
-    "Cycle 15 (Atelier_Windows/RPi_Package/opt_iris_vision/master_prod.py) : JSON trop long ou non valide, passage au cycle suivant."
+    "Cycle 15 (Atelier_Windows/RPi_Package/opt_iris_vision/master_prod.py) : JSON trop long ou non valide, passage au cycle suivant.",
+    "✅ Cycle 16 [2026-12-07 23:07] : Edited Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/autologin-tty1.conf (+5 -0) -> Improve autologin-tty1 service (Push GitHub (nightlab-auto) OK)",
+    "Cycle 17 (Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/iris-fls-sync.timer) : JSON trop long ou non valide, passage au cycle suivant."
   ],
   "touched_counts": {
     ".gitattributes": 1,
@@ -45,6 +47,8 @@
     "Atelier_Windows/RPi_Package/systeme_linux_rpi/network_templates/vlan-vision.nmconnection": 1,
     "Atelier_Windows/RPi_Package/systeme_linux_rpi/security_ot/fls_smb.cred.example": 1,
     "Atelier_Windows/RPi_Package/opt_iris_vision/master_prod.py": 1,
-    "Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/autologin-tty1.conf": 1
+    "Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/autologin-tty1.conf": 1,
+    "Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/iris-fls-sync.timer": 1,
+    "Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/master-spare.service": 1
   }
 }
