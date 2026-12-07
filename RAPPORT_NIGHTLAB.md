@@ -13,3 +13,6 @@ Enhanced systemd unit for slaves-vision: added dependency on master-vision.servi
 ### ✅ Cycle 23 [2026-12-07 23:23] — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/master-vision.service` (+5 -1) : Add network dependency, restart on failure, env vars, reload/stop
 Enhanced systemd service file with environment variables, ExecReload, ExecStop, and changed restart policy to on-failure.
 
+### ✅ Cycle 28 [2026-12-07 23:35] — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/boot_cmdline_iris.txt` (+1 -1) : Add root and console options to boot cmdline
+Added root device, rootwait, initrd, and console parameters to the boot command line, and reordered options for improved readability and boot performance.
+

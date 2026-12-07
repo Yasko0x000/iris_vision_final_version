@@ -22,3 +22,6 @@ Audit complet, runtime simulé, état initial enregistré
 
 ### [2026-12-07 23:23] NightLab Cycle #23 — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/master-vision.service` (+5 -1)
 - **Add network dependency, restart on failure, env vars, reload/stop** : Enhanced systemd service file with environment variables, ExecReload, ExecStop, and changed restart policy to on-failure.
+
+### [2026-12-07 23:35] NightLab Cycle #28 — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/boot_cmdline_iris.txt` (+1 -1)
+- **Add root and console options to boot cmdline** : Added root device, rootwait, initrd, and console parameters to the boot command line, and reordered options for improved readability and boot performance.
