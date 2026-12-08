@@ -37,3 +37,6 @@ Added default python executable, added build directory, added version field for 
 ### ✅ Cycle 77 [2026-12-08 01:57] — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/boot_cmdline_iris.txt` (+1 -1) : Improve boot command line
 Added rootfstype=ext4, reordered parameters for readability
 
+### ✅ Cycle 79 [2026-12-08 02:03] — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/iris-fls-sync.timer` (+4 -1) : Add persistence and calendar to timer
+Added Persistent=true, ConditionPathExists, OnCalendar, and reduced AccuracySec to 1s for improved timer reliability and scheduling precision.
+

@@ -4,7 +4,10 @@ Description=IRIS VISION - Planificateur Export NOK Forvia FLS (Toutes les 60s)
 [Timer]
 OnBootSec=45s
 OnUnitActiveSec=60s
-AccuracySec=10s
+OnCalendar=*-*-* 00:00:45
+AccuracySec=1s
+Persistent=true
+ConditionPathExists=/etc/iris-fls-sync.service
 Unit=iris-fls-sync.service
 
 [Install]

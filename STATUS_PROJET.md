@@ -46,3 +46,6 @@ Audit complet, runtime simulé, état initial enregistré
 
 ### [2026-12-08 01:57] NightLab Cycle #77 — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/boot_cmdline_iris.txt` (+1 -1)
 - **Improve boot command line** : Added rootfstype=ext4, reordered parameters for readability
+
+### [2026-12-08 02:03] NightLab Cycle #79 — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/iris-fls-sync.timer` (+4 -1)
+- **Add persistence and calendar to timer** : Added Persistent=true, ConditionPathExists, OnCalendar, and reduced AccuracySec to 1s for improved timer reliability and scheduling precision.
