@@ -31,3 +31,6 @@ Removed unnecessary braces around DISPLAY, added comment for clarity, and kept t
 ### ✅ Cycle 61 [2026-12-08 01:12] — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/autologin-tty1.conf` (+8 -4) : Reformat autologin-tty1.service
 Added [Unit] and [Install] sections, switched to -a autologin flag, added RemainAfterExit=yes for persistence.
 
+### ✅ Cycle 68 [2026-12-08 01:32] — Edited `Atelier_Windows/trainer_config.json` (+4 -2) : Update trainer config with defaults
+Added default python executable, added build directory, added version field for future compatibility
+

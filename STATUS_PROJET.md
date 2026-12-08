@@ -40,3 +40,6 @@ Audit complet, runtime simulé, état initial enregistré
 
 ### [2026-12-08 01:12] NightLab Cycle #61 — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/autologin-tty1.conf` (+8 -4)
 - **Reformat autologin-tty1.service** : Added [Unit] and [Install] sections, switched to -a autologin flag, added RemainAfterExit=yes for persistence.
+
+### [2026-12-08 01:32] NightLab Cycle #68 — Edited `Atelier_Windows/trainer_config.json` (+4 -2)
+- **Update trainer config with defaults** : Added default python executable, added build directory, added version field for future compatibility
