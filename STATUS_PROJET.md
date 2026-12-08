@@ -34,3 +34,6 @@ Audit complet, runtime simulé, état initial enregistré
 
 ### [2026-12-07 23:53] NightLab Cycle #35 — Edited `Atelier_Windows/RPi_Package/opt_iris_vision/recettes.json` (+13 -2)
 - **Add program 3 and description field** : Rewrote the entire recettes.json file to include a description and date for each program, and added a new program 3 with its own set of required and forbidden pieces. This improves documentation and future extensibility.
+
+### [2026-12-08 01:04] NightLab Cycle #58 — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/network_templates/bash_profile_kiosk` (+2 -1)
+- **Simplify DISPLAY check and add comment** : Removed unnecessary braces around DISPLAY, added comment for clarity, and kept the same logic for starting the kiosk session on tty1.
