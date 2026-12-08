@@ -28,3 +28,6 @@ Rewrote the entire recettes.json file to include a description and date for each
 ### ✅ Cycle 58 [2026-12-08 01:04] — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/network_templates/bash_profile_kiosk` (+2 -1) : Simplify DISPLAY check and add comment
 Removed unnecessary braces around DISPLAY, added comment for clarity, and kept the same logic for starting the kiosk session on tty1.
 
+### ✅ Cycle 61 [2026-12-08 01:12] — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/autologin-tty1.conf` (+8 -4) : Reformat autologin-tty1.service
+Added [Unit] and [Install] sections, switched to -a autologin flag, added RemainAfterExit=yes for persistence.
+
