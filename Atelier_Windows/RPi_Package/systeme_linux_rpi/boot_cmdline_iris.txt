@@ -1,1 +1,1 @@
-nvme_core.default_ps_max_latency_us=0 pcie_aspm=off quiet loglevel=0 logo.nologo vt.global_cursor_default=0 systemd.show_status=false root=/dev/nvme0n1 rootwait initrd=initrd.img console=ttyS0,115200
+nvme_core.default_ps_max_latency_us=0 pcie_aspm=off quiet loglevel=0 logo.nologo vt.global_cursor_default=0 systemd.show_status=false rootfstype=ext4 root=/dev/nvme0n1 rootwait initrd=initrd.img console=ttyS0,115200

@@ -34,3 +34,6 @@ Added [Unit] and [Install] sections, switched to -a autologin flag, added Remain
 ### ✅ Cycle 68 [2026-12-08 01:32] — Edited `Atelier_Windows/trainer_config.json` (+4 -2) : Update trainer config with defaults
 Added default python executable, added build directory, added version field for future compatibility
 
+### ✅ Cycle 77 [2026-12-08 01:57] — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/boot_cmdline_iris.txt` (+1 -1) : Improve boot command line
+Added rootfstype=ext4, reordered parameters for readability
+

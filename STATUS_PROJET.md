@@ -43,3 +43,6 @@ Audit complet, runtime simulé, état initial enregistré
 
 ### [2026-12-08 01:32] NightLab Cycle #68 — Edited `Atelier_Windows/trainer_config.json` (+4 -2)
 - **Update trainer config with defaults** : Added default python executable, added build directory, added version field for future compatibility
+
+### [2026-12-08 01:57] NightLab Cycle #77 — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/boot_cmdline_iris.txt` (+1 -1)
+- **Improve boot command line** : Added rootfstype=ext4, reordered parameters for readability
