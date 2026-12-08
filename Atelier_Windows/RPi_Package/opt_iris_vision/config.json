@@ -16,7 +16,7 @@
     "pin_maintenance": "1234",
     "custom_cam_cmds": [],
     "v4l2_settings": {
-        "auto_exposure": 1,
+        "auto_exposure": true,
         "exposure_time_absolute": 300,
         "gain": 10,
         "brightness": 0,
@@ -25,7 +25,12 @@
     },
     "gestion_stockage": {
         "limite_go": 180,
-        "compression_qualite": 60,
+        "compression_quality": 60,
         "format_export": "webp"
-    }
+    },
+    "resolution": {
+        "width": 3840,
+        "height": 2160
+    },
+    "config_timestamp": "2026-12-08T12:00:00Z"
 }

@@ -49,3 +49,6 @@ Audit complet, runtime simulé, état initial enregistré
 
 ### [2026-12-08 02:03] NightLab Cycle #79 — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/iris-fls-sync.timer` (+4 -1)
 - **Add persistence and calendar to timer** : Added Persistent=true, ConditionPathExists, OnCalendar, and reduced AccuracySec to 1s for improved timer reliability and scheduling precision.
+
+### [2026-12-08 02:08] NightLab Cycle #81 — Edited `Atelier_Windows/RPi_Package/opt_iris_vision/config.json` (+8 -3)
+- **Add resolution and timestamp, convert auto_exposure to boolean** : Enhanced config.json with resolution, timestamp, and boolean auto_exposure for better readability and consistency.

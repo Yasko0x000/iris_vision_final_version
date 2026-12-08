@@ -6,11 +6,11 @@
   "goal": "Mission 6h en continu sur iris_vision_final_version : (1) Corriger tous les bugs, sécuriser les sudoers, les scripts Bash RPi (auto_clone, make_golden_image, install_appliance) et la haute disponibilité Master/Spare/Slaves, (2) Harmoniser et compléter toute la documentation dans docs/ (corriger les routes 404, les doublons de numérotation, les PVID/VLAN et les procédures Forvia), (3) Développer et différencier radicalement les 3 variantes d'interface et d'ergonomie dans Atelier_Windows : transformer iris_trainer_design1_cockpit.py en Cockpit Industriel sombre Single-Screen HUD, transformer iris_trainer_design2_wizard.py en Assistant Guidé Step-by-Step en 4 étapes, et transformer iris_trainer_design3_analytics.py en Console Data-Science & Fleet Analytics style Grafana, tout en améliorant aussi iris_trainer_v5.py et en garantissant que chaque fichier compile sans erreur.",
   "git_branch": "nightlab-auto",
   "git_remote": "Branche 'nightlab-auto' reliée à git@github.com:Yasko0x000/iris_vision_final_version.git",
-  "current_cycle": 79,
+  "current_cycle": 81,
   "max_cycles": 85,
-  "commits_ok": 13,
+  "commits_ok": 14,
   "rollbacks": 1,
-  "last_action": "Cycle 79/85 : Modification de 'Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/iris-fls-sync.timer' (Passe #2 : Correction de bugs, cohérence doc/code, sécurité et robustesse.)...",
+  "last_action": "Cycle 81/85 : Modification de 'Atelier_Windows/RPi_Package/opt_iris_vision/config.json' (Passe #2 : Correction de bugs, cohérence doc/code, sécurité et robustesse.)...",
   "stop_requested": false,
   "history": [
     "Cycle 1 (.gitattributes) : JSON trop long ou non valide, passage au cycle suivant.",
@@ -90,7 +90,9 @@
     "Cycle 75 (docs/06_INSTALLATION_RPI_DE_ZERO_ET_CYBER_OT.md) : JSON trop long ou non valide, passage au cycle suivant.",
     "Cycle 76 (.gitattributes) : JSON trop long ou non valide, passage au cycle suivant.",
     "✅ Cycle 77 [2026-12-08 01:57] : Edited Atelier_Windows/RPi_Package/systeme_linux_rpi/boot_cmdline_iris.txt (+1 -1) -> Improve boot command line (Push GitHub (nightlab-auto) OK)",
-    "Cycle 78 (Atelier_Windows/RPi_Package/systeme_linux_rpi/install_appliance_rpi5.sh) : JSON trop long ou non valide, passage au cycle suivant."
+    "Cycle 78 (Atelier_Windows/RPi_Package/systeme_linux_rpi/install_appliance_rpi5.sh) : JSON trop long ou non valide, passage au cycle suivant.",
+    "✅ Cycle 79 [2026-12-08 02:03] : Edited Atelier_Windows/RPi_Package/systeme_linux_rpi/systemd/iris-fls-sync.timer (+4 -1) -> Add persistence and calendar to timer (Push GitHub (nightlab-auto) OK)",
+    "Cycle 80 (docs/04_MANUEL_ATELIER_IA_WINDOWS.md) : JSON trop long ou non valide, passage au cycle suivant."
   ],
   "touched_counts": {
     ".gitattributes": 2,
@@ -129,7 +131,7 @@
     "docs/PROCEDURE_MAINTENANCE_ET_COMPILATION_ATELIER.md": 1,
     "Atelier_Windows/RPi_Package/opt_iris_vision/recettes.json": 1,
     "Atelier_Windows/RPi_Package/systeme_linux_rpi/network_templates/vlan-profinet.nmconnection": 1,
-    "Atelier_Windows/RPi_Package/opt_iris_vision/config.json": 1,
+    "Atelier_Windows/RPi_Package/opt_iris_vision/config.json": 2,
     "docs/05_PLAN_ADRESSAGE_ET_CABLAGE_SWITCH.md": 2,
     "Atelier_Windows/RPi_Package/systeme_linux_rpi/boot_config_iris.txt": 1,
     "Bibliotheque_IRIS/bibliotheque.json": 2,
@@ -142,6 +144,6 @@
     "docs/02_MANUEL_MAINTENANCE_NIVEAU_1.md": 1,
     "Atelier_Windows/RPi_Package/opt_iris_vision/start_kiosk.sh": 2,
     "Atelier_Windows/RPi_Package/systeme_linux_rpi/security_ot/iris-vision-ha.sudoers": 2,
-    "docs/04_MANUEL_ATELIER_IA_WINDOWS.md": 1
+    "docs/04_MANUEL_ATELIER_IA_WINDOWS.md": 2
   }
 }
