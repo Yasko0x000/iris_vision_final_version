@@ -1,19 +1,21 @@
 [connection]
-id=iris-vlan10-profinet
+id=iris-vlan30-profinet
 uuid=20260000-0000-4000-8000-000000000010
 type=vlan
-interface-name=eth0.10
+interface-name=eth0.30
 autoconnect=true
 
 [vlan]
 egress-priority-map=
 flags=1
-id=10
+id=30
 ingress-priority-map=
 parent=eth0
+mtu=1500
 
 [ipv4]
-address1=192.168.0.5/24
+address1=192.168.30.1/24
+gateway=192.168.30.254
 method=manual
 never-default=true
 

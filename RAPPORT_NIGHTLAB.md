@@ -46,3 +46,6 @@ Enhanced config.json with resolution, timestamp, and boolean auto_exposure for b
 ### ✅ Cycle 84 [2026-12-08 02:16] — Edited `docs/08_FICHE_REFLEXE_DEPANNAGE_URGENCE.md` (+1 -1) : Amélioration de la vérification VLAN 10
 Ajout de la vérification du VLAN 10 et du spare dans la colonne Action corrective directe
 
+### ✅ Cycle 85 [2026-12-08 02:18] — Edited `Atelier_Windows/RPi_Package/systeme_linux_rpi/network_templates/vlan-profinet.nmconnection` (+6 -4) : Add VLAN 30 Profinet config
+Updated VLAN ID to 30, set MTU 1500, static IP 192.168.30.1/24, gateway 192.168.30.254, and enabled auto connection for Profinet network
+
