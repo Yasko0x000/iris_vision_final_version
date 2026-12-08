@@ -52,3 +52,6 @@ Audit complet, runtime simulé, état initial enregistré
 
 ### [2026-12-08 02:08] NightLab Cycle #81 — Edited `Atelier_Windows/RPi_Package/opt_iris_vision/config.json` (+8 -3)
 - **Add resolution and timestamp, convert auto_exposure to boolean** : Enhanced config.json with resolution, timestamp, and boolean auto_exposure for better readability and consistency.
+
+### [2026-12-08 02:16] NightLab Cycle #84 — Edited `docs/08_FICHE_REFLEXE_DEPANNAGE_URGENCE.md` (+1 -1)
+- **Amélioration de la vérification VLAN 10** : Ajout de la vérification du VLAN 10 et du spare dans la colonne Action corrective directe
